@@ -1,4 +1,3 @@
-# git_test
-hello odin!
-is this working???
-why it isnt working?
+# Recipie teller
+hello!
+this is a simple test website that tells recipies.
