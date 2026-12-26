@@ -1,9 +1,5 @@
 # Recipie teller
 hello!
-this is a simple test website that tells recipies.
-
-
-
-
+this is a simple test website that tells recipes.
 
 
